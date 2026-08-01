@@ -1,0 +1,16 @@
+{
+  "mic": {
+    "mode": "auto",
+    "device_index": null,
+    "device_name": "",
+    "hostapi": "auto"
+  },
+  "model": "small",
+  "lang": "es",
+  "device": "cpu",
+  "compute": "int8",
+  "key": "f9",
+  "key2": "enter",
+  "key_quit": "f10",
+  "mode": "hold"
+}

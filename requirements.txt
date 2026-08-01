@@ -1,0 +1,15 @@
+# Dictado por voz local (Whisper) — skycode-ia.com
+# Python 3.10+ recomendado (probado con 3.12 en Windows)
+
+faster-whisper>=1.0.0
+sounddevice>=0.4.6
+keyboard>=0.13.5
+numpy>=1.24.0
+truststore>=0.9.0; platform_system=="Windows"
+
+# App de escritorio (dictado_app.py) — opcional
+Pillow>=10.0.0
+requests>=2.31.0
+
+# Servidor movil (servidor.py) — opcional
+flask>=3.0.0

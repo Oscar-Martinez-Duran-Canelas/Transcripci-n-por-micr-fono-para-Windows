@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Config local del usuario (copia desde config.example.json)
+config.json
+
+# Logs y temporales
+*.log
+srv_out.log
+srv_err.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Modelos / cache HuggingFace (no subir)
+.cache/
+models/
+*.bin
+*.pt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Workspace local de chat (si se usa servidor)
+workspace/*
+!workspace/README.md
